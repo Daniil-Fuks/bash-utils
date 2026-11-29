@@ -1,0 +1,10 @@
+Another file
+HELLO there
+Goodbye world
+123 456 789
+
+Empty line above
+cat dog mouse
+Hello again
+test123
+WORLD

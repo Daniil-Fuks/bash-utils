@@ -1,0 +1,7 @@
+Line one
+	Line with a tab
+Line with several spaces     between words
+Line three
+Line three
+		Two tabs at the beginning
+A very long line: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.

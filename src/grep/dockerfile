@@ -1,0 +1,14 @@
+
+FROM alpine:3.20
+
+RUN apk add --no-cache build-base make
+
+WORKDIR /app
+
+COPY . .
+
+# Удаляем бинарник, собранный на macOS
+RUN rm -f s21_grep
+
+# Собираем программу и запускаем автотесты
+CMD ["sh", "-c", "make clean && make && sh test_grep.sh ./s21_grep"]
